@@ -16,7 +16,7 @@ maven.buildMavenPackage {
   };
 
   mvnJdk = jdk17_headless;
-  mvnHash = "sha256-skxvEVFiczaYVOCb52V0kL/AvMMDLijItLBQxcssE+w=";
+  mvnHash = "sha256-W4GODLE1iIGNvlkC62m+cdUwSpZtkrBF36AuaJYXq2o=";
   mvnParameters = "-Dsass.skip";
   doCheck = false;
 
